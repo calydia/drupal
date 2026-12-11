@@ -1,0 +1,22 @@
+uuid: 688a1eb3-0b07-53e2-b38e-a8b2695bd0e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body_text
+    - node.type.blog_writer
+  module:
+    - text
+id: node.blog_writer.field_body_text
+field_name: field_body_text
+entity_type: node
+bundle: blog_writer
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

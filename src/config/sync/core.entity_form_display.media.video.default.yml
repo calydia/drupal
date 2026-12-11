@@ -12,6 +12,7 @@ dependencies:
     - media.type.video
   module:
     - file
+    - media_library
     - path
 _core:
   default_config_hash: 0kIIaDTt6dixXy8TZkat2MNGZJ6vkRG8TaBWTy3E1bM

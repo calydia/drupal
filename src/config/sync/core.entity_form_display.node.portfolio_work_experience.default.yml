@@ -15,7 +15,7 @@ dependencies:
     - link
     - path
     - rabbit_hole
-    - text
+    - text_with_summary
 id: node.portfolio_work_experience.default
 targetEntityType: node
 bundle: portfolio_work_experience

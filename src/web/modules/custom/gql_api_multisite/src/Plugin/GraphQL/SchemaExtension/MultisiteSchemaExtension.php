@@ -650,7 +650,7 @@ class MultisiteSchemaExtension extends SdlSchemaExtensionPluginBase {
         $builder->produce('property_path')
           ->map('type', $builder->fromValue('entity:node'))
           ->map('value', $builder->fromParent())
-          ->map('path', $builder->fromValue('body.value')
+          ->map('path', $builder->fromValue('field_body_text.value')
         )
       )
     )
@@ -660,7 +660,7 @@ class MultisiteSchemaExtension extends SdlSchemaExtensionPluginBase {
       $builder->produce('property_path')
         ->map('type', $builder->fromValue('entity:node'))
         ->map('value', $builder->fromParent())
-        ->map('path', $builder->fromValue('body.value')
+        ->map('path', $builder->fromValue('field_body_text.value')
       )
     );
 
@@ -787,7 +787,7 @@ class MultisiteSchemaExtension extends SdlSchemaExtensionPluginBase {
       $builder->produce('property_path')
         ->map('type', $builder->fromValue('entity:node'))
         ->map('value', $builder->fromParent())
-        ->map('path', $builder->fromValue('body.value')
+        ->map('path', $builder->fromValue('field_body_text.value')
       )
     );
 

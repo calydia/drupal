@@ -13,7 +13,7 @@ dependencies:
     - field.field.node.portfolio_education.rabbit_hole__settings
     - node.type.portfolio_education
   module:
-    - text
+    - text_with_summary
     - user
 id: node.portfolio_education.teaser
 targetEntityType: node

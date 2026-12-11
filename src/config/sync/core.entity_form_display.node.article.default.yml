@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.article.field_blog_listing_image
     - field.field.node.article.field_blog_main_image
     - field.field.node.article.field_blog_secondary_categories
+    - field.field.node.article.field_body_text
     - field.field.node.article.field_box_content
     - field.field.node.article.field_box_title
     - field.field.node.article.field_featured_category_post
@@ -28,16 +29,6 @@ targetEntityType: node
 bundle: article
 mode: default
 content:
-  body:
-    type: text_textarea_with_summary
-    weight: 12
-    region: content
-    settings:
-      rows: 9
-      summary_rows: 3
-      placeholder: ''
-      show_summary: false
-    third_party_settings: {  }
   created:
     type: datetime_timestamp
     weight: 2
@@ -76,6 +67,14 @@ content:
       match_operator: CONTAINS
       match_limit: 10
       size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_body_text:
+    type: text_textarea
+    weight: 12
+    region: content
+    settings:
+      rows: 9
       placeholder: ''
     third_party_settings: {  }
   field_box_content:
@@ -179,4 +178,5 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  body: true

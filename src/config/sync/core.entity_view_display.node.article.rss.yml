@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.article.field_blog_listing_image
     - field.field.node.article.field_blog_main_image
     - field.field.node.article.field_blog_secondary_categories
+    - field.field.node.article.field_body_text
     - field.field.node.article.field_box_content
     - field.field.node.article.field_box_title
     - field.field.node.article.field_image_credits
@@ -34,8 +35,10 @@ hidden:
   field_blog_listing_image: true
   field_blog_main_image: true
   field_blog_secondary_categories: true
+  field_body_text: true
   field_box_content: true
   field_box_title: true
+  field_featured_category_post: true
   field_image_credits: true
   field_meta_description: true
   field_writer: true

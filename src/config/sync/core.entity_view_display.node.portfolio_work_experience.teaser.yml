@@ -12,7 +12,7 @@ dependencies:
     - field.field.node.portfolio_work_experience.rabbit_hole__settings
     - node.type.portfolio_work_experience
   module:
-    - text
+    - text_with_summary
     - user
 id: node.portfolio_work_experience.teaser
 targetEntityType: node

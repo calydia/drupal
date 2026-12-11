@@ -81,7 +81,7 @@ class CreateArticle extends DataProducerPluginBase implements ContainerFactoryPl
       $values = [
         'type' => 'article',
         'title' => $data['title'],
-        'body' => $data['description'],
+        'field_body_text' => $data['description'],
       ];
       $node = Node::create($values);
       $node->save();

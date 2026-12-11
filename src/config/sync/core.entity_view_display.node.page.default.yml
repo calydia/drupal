@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.page.body
+    - field.field.node.page.field_body_text
     - field.field.node.page.field_meta_description
     - field.field.node.page.rabbit_hole__settings
     - node.type.page
@@ -17,7 +18,7 @@ targetEntityType: node
 bundle: page
 mode: default
 content:
-  body:
+  field_body_text:
     type: text_default
     label: hidden
     settings: {  }
@@ -35,4 +36,5 @@ content:
     weight: 101
     region: content
 hidden:
+  body: true
   rabbit_hole__settings: true

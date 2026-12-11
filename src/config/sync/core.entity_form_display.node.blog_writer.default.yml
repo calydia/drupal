@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.blog_writer.body
+    - field.field.node.blog_writer.field_body_text
     - field.field.node.blog_writer.field_writer_image
     - field.field.node.blog_writer.rabbit_hole__settings
     - node.type.blog_writer
@@ -17,21 +18,19 @@ targetEntityType: node
 bundle: blog_writer
 mode: default
 content:
-  body:
-    type: text_textarea_with_summary
-    weight: 121
-    region: content
-    settings:
-      rows: 9
-      summary_rows: 3
-      placeholder: ''
-      show_summary: false
-    third_party_settings: {  }
   created:
     type: datetime_timestamp
     weight: 10
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_body_text:
+    type: text_textarea
+    weight: 121
+    region: content
+    settings:
+      rows: 9
+      placeholder: ''
     third_party_settings: {  }
   field_writer_image:
     type: media_library_widget
@@ -92,4 +91,5 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  body: true

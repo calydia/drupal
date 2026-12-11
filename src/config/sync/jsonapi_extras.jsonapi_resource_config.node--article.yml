@@ -159,6 +159,12 @@ resourceFields:
     publicName: body
     enhancer:
       id: ''
+  field_body_text:
+    disabled: true
+    fieldName: field_body_text
+    publicName: field_body_text
+    enhancer:
+      id: ''
   field_blog_category:
     disabled: false
     fieldName: field_blog_category

@@ -17,7 +17,7 @@ dependencies:
     - field.field.node.portfolio_project.rabbit_hole__settings
     - node.type.portfolio_project
   module:
-    - text
+    - text_with_summary
     - user
 id: node.portfolio_project.teaser
 targetEntityType: node

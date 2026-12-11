@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.body
     - field.storage.node.field_blog_category
+    - field.storage.node.field_body_text
     - node.type.article
   module:
     - node
@@ -296,8 +296,8 @@ display:
           field_api_classes: false
         body:
           id: body
-          table: node__body
-          field: body
+          table: node__field_body_text
+          field: field_body_text
           relationship: none
           group_type: group
           admin_label: ''
@@ -431,6 +431,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 10
           total_pages: null
           id: 0
@@ -445,7 +446,6 @@ display:
             items_per_page_options_all_label: '- All -'
             offset: false
             offset_label: Offset
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -552,7 +552,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_body_text'
         - 'config:field.storage.node.field_blog_category'
   feed_1:
     id: feed_1
@@ -581,5 +581,5 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_body_text'
         - 'config:field.storage.node.field_blog_category'

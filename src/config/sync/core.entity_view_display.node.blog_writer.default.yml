@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.blog_writer.body
+    - field.field.node.blog_writer.field_body_text
     - field.field.node.blog_writer.field_writer_image
     - field.field.node.blog_writer.rabbit_hole__settings
     - node.type.blog_writer
@@ -15,7 +16,7 @@ targetEntityType: node
 bundle: blog_writer
 mode: default
 content:
-  body:
+  field_body_text:
     type: text_default
     label: hidden
     settings: {  }
@@ -37,4 +38,5 @@ content:
     weight: 100
     region: content
 hidden:
+  body: true
   rabbit_hole__settings: true

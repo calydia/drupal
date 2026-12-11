@@ -21,6 +21,7 @@ dependencies:
     - path
     - rabbit_hole
     - text
+    - text_with_summary
 id: node.portfolio_project.default
 targetEntityType: node
 bundle: portfolio_project
