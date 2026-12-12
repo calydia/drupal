@@ -30,3 +30,27 @@ function gql_api_multisite_update_11001(): void {
     }
   }
 }
+
+/**
+ * Replace the legacy AblePlayer formatter before view dependency updates.
+ */
+function gql_api_multisite_update_11002(): void {
+  $display = \Drupal::configFactory()->getEditable('core.entity_view_display.media.video.default');
+  $video = $display->get('content.field_media_video_file');
+  if (($video['type'] ?? NULL) !== 'ableplayer_video') {
+    return;
+  }
+
+  $video['type'] = 'file_video';
+  $video['settings'] = [
+    'controls' => TRUE,
+    'autoplay' => FALSE,
+    'loop' => FALSE,
+    'multiple_file_display_type' => 'tags',
+    'muted' => FALSE,
+    'playsinline' => FALSE,
+    'width' => 640,
+    'height' => 480,
+  ];
+  $display->set('content.field_media_video_file', $video)->save(TRUE);
+}
