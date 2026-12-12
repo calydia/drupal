@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.media.remote_video.ableplayer_audio_description
     - field.field.media.remote_video.field_media_oembed_video
     - media.type.remote_video
 _core:
@@ -22,7 +21,6 @@ content:
     weight: 1
     region: content
 hidden:
-  ableplayer_audio_description: true
   created: true
   name: true
   thumbnail: true
