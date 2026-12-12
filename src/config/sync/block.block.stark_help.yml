@@ -1,16 +1,16 @@
-uuid: 9c22d82f-fbb6-4ffb-9b8a-b53c9a5d406e
+uuid: f0ac6c45-6bec-4819-b502-bd2fc9aa20f7
 langcode: en
 status: true
 dependencies:
   module:
     - help
   theme:
-    - claro
+    - stark
 _core:
-  default_config_hash: jccFSSVqV0WCDb6NtML1VWAWTtDbZ-zn5YgTRMgMrIM
-id: claro_help
-theme: claro
-region: help
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: stark_help
+theme: stark
+region: sidebar_first
 weight: 0
 provider: null
 plugin: help_block

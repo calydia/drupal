@@ -1,15 +1,15 @@
-uuid: 63eff03f-6a89-435a-98d7-db04c6561bc7
+uuid: a8b1eb07-c883-4088-8a05-f5776be11901
 langcode: en
 status: true
 dependencies:
   theme:
-    - claro
+    - stark
 _core:
-  default_config_hash: ACjBZI5shAMiiUpsz-inLYVXDqNNXRnSzAWV3kV_8Hw
-id: claro_primary_local_tasks
-theme: claro
-region: header
-weight: 0
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: stark_primary_local_tasks
+theme: stark
+region: highlighted
+weight: -4
 provider: null
 plugin: local_tasks_block
 settings:

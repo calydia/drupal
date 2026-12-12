@@ -1,15 +1,15 @@
-uuid: 61382981-946c-4e38-947e-63a8fbbe27a3
+uuid: 04607245-009b-479f-bbc4-fc93d670b8be
 langcode: en
 status: false
 dependencies:
   module:
     - search
   theme:
-    - olivero
+    - stark
 _core:
   default_config_hash: imMyHD6LYci0gtXq56qr9ZKGHzbEG9uFydrN5EhKtSU
-id: olivero_search_form_wide
-theme: olivero
+id: stark_search_form_wide
+theme: stark
 region: secondary_menu
 weight: -5
 provider: null

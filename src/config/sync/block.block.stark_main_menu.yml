@@ -1,4 +1,4 @@
-uuid: b189ba50-6852-4043-8dce-bb56745f1bc8
+uuid: 0f7e1f57-355b-4ebc-b84f-a95b74b46601
 langcode: en
 status: false
 dependencies:
@@ -8,11 +8,11 @@ dependencies:
     - system
     - user
   theme:
-    - olivero
+    - stark
 _core:
   default_config_hash: KWAiziL39uEzmOJEql_wbUP2RtqGceL3WM2CfxhMelE
-id: olivero_main_menu
-theme: olivero
+id: stark_main_menu
+theme: stark
 region: primary_menu
 weight: 0
 provider: null

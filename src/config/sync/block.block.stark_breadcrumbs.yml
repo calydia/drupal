@@ -1,4 +1,4 @@
-uuid: 441676a2-e78b-49b2-8a83-3e7fac52e8b4
+uuid: 630038f8-f43a-4798-a479-65b6b9e654ad
 langcode: en
 status: true
 dependencies:
@@ -6,11 +6,11 @@ dependencies:
     - system
     - user
   theme:
-    - olivero
+    - stark
 _core:
   default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
-id: olivero_breadcrumbs
-theme: olivero
+id: stark_breadcrumbs
+theme: stark
 region: breadcrumb
 weight: 0
 provider: null

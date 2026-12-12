@@ -1,15 +1,15 @@
-uuid: b90b3cca-3333-4113-897a-4b29327a9ef5
+uuid: cbc73333-8ad0-42b6-b85d-f091cb7f19ab
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - claro
+    - stark
 _core:
-  default_config_hash: a0Yyx1GeyKarZ4T_yXQBR_ZFKnXiFLtxAb6gWLd8nr0
-id: claro_content
-theme: claro
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: stark_content
+theme: stark
 region: content
 weight: 0
 provider: null
