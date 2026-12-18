@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.article.field_body_text
     - field.field.node.article.field_box_content
     - field.field.node.article.field_box_title
+    - field.field.node.article.field_featured_category_post
     - field.field.node.article.field_image_credits
     - field.field.node.article.field_meta_description
     - field.field.node.article.field_writer
